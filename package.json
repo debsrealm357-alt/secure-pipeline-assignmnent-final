@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/debsrealm357-alt/secure-pipeline-assignmnent-final/issues"
   },
-  "homepage": "https://github.com/debsrealm357-alt/secure-pipeline-assignmnent-final#readme"
+  "homepage": "https://github.com/debsrealm357-alt/secure-pipeline-assignmnent-final#readme",
+  "dependencies": {
+    "lodash": "^4.17.15"
+  }
 }
